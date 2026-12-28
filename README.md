@@ -108,7 +108,23 @@ Next.js · FastAPI · PostgreSQL · Docker · Telegram
 
 [Repositorio](https://github.com/Ciscojes/jobradar)
 
-### 04. [AICON Web](https://github.com/Ciscojes/aicon-web)
+### 04. [Atajo](https://github.com/Ciscojes/atajo)
+
+**Gestor de enlaces personales para escritorio y móvil.**
+
+[Probar sin cuenta](https://ciscojes.github.io/atajo/?preview) · [Ver capturas en el portafolio](https://ciscojes.github.io/#atajo) · [Repositorio](https://github.com/Ciscojes/atajo)
+
+Desarrollé Atajo para organizar enlaces por categoría y consultarlos desde distintos dispositivos. La demo permite editar una colección de ejemplo que se restablece al recargar la página.
+
+- Integré la autenticación de Supabase y configuré [políticas de acceso por fila en PostgreSQL](https://github.com/Ciscojes/atajo/blob/main/supabase/schema.sql) para separar los enlaces de cada usuario.
+- Implementé tres vistas y una búsqueda que permite ampliar la consulta a todas las categorías sin volver a escribirla.
+- Automaticé [pruebas con Playwright](https://github.com/Ciscojes/atajo/blob/main/tests/atajo.spec.js) para comprobar la edición, el orden de los enlaces y la accesibilidad en escritorio y móvil.
+
+**Stack tecnológico**
+
+JavaScript · HTML · CSS · Supabase · PostgreSQL · Playwright · GitHub Actions
+
+### 05. [AICON Web](https://github.com/Ciscojes/aicon-web)
 
 **Plataforma de gestión inmobiliaria y comercial.**
 
@@ -126,7 +142,7 @@ Next.js · React · TypeScript · Supabase · GitHub Actions
 
 [Repositorio](https://github.com/Ciscojes/aicon-web) · [Estado del proyecto](https://github.com/Ciscojes/aicon-web/blob/main/docs/STATUS.md)
 
-### 05. [Tutor educativo con Gemini](https://github.com/Ciscojes/tutor-css-gemini)
+### 06. [Tutor educativo con Gemini](https://github.com/Ciscojes/tutor-css-gemini)
 
 **Asistente educativo basado en recuperación documental e inteligencia artificial.**
 
